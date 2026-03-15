@@ -1,0 +1,5 @@
+# Virtual environment
+v_env/
+
+# macOS
+.DS_Store
